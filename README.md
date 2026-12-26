@@ -1,7 +1,7 @@
 ### Hi, I'm talltze
 
-专注于维护精简、实测验证的 **Loon / Clash** 网络分流规则与轻量级 iOS 插件。  
-Maintaining clean, traffic-verified **Loon / Clash** rulesets and lightweight iOS plugins.
+专注于维护精简、实测验证的 **Loon** 网络分流规则与轻量级 iOS 插件。  
+Maintaining clean, traffic-verified **Loon** rulesets and lightweight iOS plugins.
 
 ---
 
@@ -9,14 +9,14 @@ Maintaining clean, traffic-verified **Loon / Clash** rulesets and lightweight iO
 
 | Repository | Description |
 | :--- | :--- |
-| [**talltze/rule**](https://github.com/talltze/rule) | 自用精简网络分流规则集，基于真实抓包持续去重与维护。<br>Curated, traffic-verified proxy rulesets for Loon, Clash / Mihomo, and Surge. |
+| [**talltze/rule**](https://github.com/talltze/rule) | 自用精简 Loon 专用网络分流规则集，基于真实抓包持续去重与维护。<br>Curated, traffic-verified proxy rulesets exclusively for Loon (`3.5.3+`). |
 | [**talltze/module**](https://github.com/talltze/module) | 自用轻量级 Loon 插件与脚本集合，面向 `Loon 3.5.1+`（iOS / iPadOS）。<br>Lightweight Loon plugins and scripts for `Loon 3.5.1+` (iOS / iPadOS). |
 
 ---
 
 #### Focus
 
-- **Network & Proxy** — Loon, Clash / Mihomo, DNS & Split-Tunneling
+- **Network & Proxy** — Loon, DNS & Split-Tunneling
 - **Automation & Tooling** — AI-assisted ruleset curation, real-traffic verification & Loon MCP workflows
 
 ---
