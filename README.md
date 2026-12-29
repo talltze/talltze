@@ -11,7 +11,7 @@ Building lightweight non-jailbreak **iOS** utilities, and maintaining clean, tra
 | :--- | :--- |
 | [**talltze/GlassKing**](https://github.com/talltze/GlassKing) | **玻璃大王** — iOS / iPadOS 液态玻璃开源合集，聚合 17 款主流应用与系统级开关（`iOS 26+` · GPL-3.0）。<br>Native iOS 26 Liquid Glass switch hub for 17 apps and system-level tuning (`iOS 26+` · GPL-3.0). |
 | [**talltze/WCLabPlus**](https://github.com/talltze/WCLabPlus) | **WCLab+** — 基于 `huami1314/WCLab` 修改的微信灰度实验室（8.0.81 扩展开关、拍摄变焦机型白名单、动态配置开关 · `iOS 16+` · GPL-3.0）。<br>Enhanced WeChat ABTest & dynamic config utility based on `huami1314/WCLab` (`iOS 16+` · GPL-3.0). |
-| [**talltze/RoamBuddy**](https://github.com/talltze/RoamBuddy) | **漫游助手** — 基于 `campsv/CarrierSwitch` 重构的双卡运营商配置切换与 APN 描述文件工具（SA 漫游专项 · `iOS 26+` · GPL-3.0）。<br>Dual-SIM carrier bundle switcher & local APN profile generator for 5G SA roaming (`iOS 26+` · GPL-3.0). |
+| [**talltze/RoamBuddy**](https://github.com/talltze/RoamBuddy) | **漫游助手** — 基于 `campsv/CarrierSwitch` 运营商配置切换与 APN 描述文件工具（SA 漫游专项 · `iOS 26+` · GPL-3.0）。<br>Dual-SIM carrier bundle switcher & local APN profile generator for 5G SA roaming (`iOS 26+` · GPL-3.0). |
 
 #### Loon Rules & Plugins
 
